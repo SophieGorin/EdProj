@@ -1,0 +1,32 @@
+# ИНСТРУКЦИЯ ПО РАЗВЕРТЫВАНИЮ ПРОЕКТА
+
+## Шаг 1: Создание виртуального окружения
+python -m venv .venv
+
+## Шаг 2: Активация виртуального окружения
+.venv\Scripts\activate
+
+## Шаг 3: Установка зависимостей
+pip install -r requirements.txt
+
+## Шаг 4: Применение миграций
+python manage.py makemigrations users
+python manage.py makemigrations products
+python manage.py makemigrations cart
+python manage.py makemigrations orders
+python manage.py migrate
+
+## Шаг 5: Создание суперпользователя
+python manage.py createsuperuser
+
+## Шаг 6: Загрузка фикстур
+python manage.py loaddata products/fixtures/categories.json
+python manage.py loaddata products/fixtures/products.json
+
+## Шаг 7: Запуск сервера
+python manage.py runserver
+
+## Доступные адреса:
+- Админ-панель: http://127.0.0.1:8000/admin/
+- Swagger документация: http://127.0.0.1:8000/swagger/
+- API товаров: http://127.0.0.1:8000/api/products/

@@ -1,0 +1,68 @@
+[
+    {
+      "model": "products.product",
+      "pk": 1,
+      "fields": {
+        "category": 1,
+        "name": "Смартфон Galaxy S23",
+        "slug": "smartfon-galaxy-s23",
+        "description": "Смартфон Samsung Galaxy S23, 256GB, черный",
+        "price": "69999.99",
+        "stock": 15,
+        "available": true
+      }
+    },
+    {
+      "model": "products.product",
+      "pk": 2,
+      "fields": {
+        "category": 1,
+        "name": "Ноутбук MacBook Air",
+        "slug": "noutbuk-macbook-air",
+        "description": "Apple MacBook Air 13, M1, 256GB, золотой",
+        "price": "89999.99",
+        "stock": 8,
+        "available": true
+      }
+    },
+    {
+      "model": "products.product",
+      "pk": 3,
+      "fields": {
+        "category": 2,
+        "name": "Футболка хлопковая",
+        "slug": "futbolka-hlopkovaya",
+        "description": "Хлопковая футболка, размеры S-XL, белая",
+        "price": "1499.99",
+        "stock": 50,
+        "available": true
+      }
+    },
+    {
+      "model": "products.product",
+      "pk": 4,
+      "fields": {
+        "category": 2,
+        "name": "Джинсы классические",
+        "slug": "dzhinsy-klassicheskie",
+        "description": "Классические джинсы, синие, размеры 30-36",
+        "price": "3499.99",
+        "stock": 25,
+        "available": true
+      }
+    },
+    {
+      "model": "products.product",
+      "pk": 5,
+      "fields": {
+        "category": 3,
+        "name": "Python для начинающих",
+        "slug": "python-dlya-nachinayushchih",
+        "description": "Книга по программированию на Python для начинающих",
+        "price": "899.99",
+        "stock": 30,
+        "available": true
+      }
+    }
+  ]
+  

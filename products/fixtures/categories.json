@@ -1,0 +1,47 @@
+[
+    {
+      "model": "products.category",
+      "pk": 1,
+      "fields": {
+        "name": "Электроника",
+        "slug": "elektronika",
+        "description": "Смартфоны, ноутбуки, планшеты и другая электроника"
+      }
+    },
+    {
+      "model": "products.category",
+      "pk": 2,
+      "fields": {
+        "name": "Одежда",
+        "slug": "odezhda",
+        "description": "Мужская и женская одежда"
+      }
+    },
+    {
+      "model": "products.category",
+      "pk": 3,
+      "fields": {
+        "name": "Книги",
+        "slug": "knigi",
+        "description": "Художественная и учебная литература"
+      }
+    },
+    {
+      "model": "products.category",
+      "pk": 4,
+      "fields": {
+        "name": "Дом и сад",
+        "slug": "dom-i-sad",
+        "description": "Товары для дома и сада"
+      }
+    },
+    {
+      "model": "products.category",
+      "pk": 5,
+      "fields": {
+        "name": "Спорт",
+        "slug": "sport",
+        "description": "Спортивные товары"
+      }
+    }
+  ]
