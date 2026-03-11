@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Python
 __pycache__/
 *.py[cod]
@@ -48,3 +49,17 @@ poetry.lock
 
 # Logs
 logs/*.log
+=======
+# Виртуальное окружение
+env/
+venv/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Файлы IDE
+.vscode/
+.idea/
+>>>>>>> 1a4b7576847409bdc1086a9df5aeeb6ae85f5288
