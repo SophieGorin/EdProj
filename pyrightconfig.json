@@ -1,0 +1,17 @@
+﻿{
+    "venv": ".venv",
+    "venvPath": ".",
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "warning",
+    "reportMissingModuleSource": "none",
+    "pythonVersion": "3.11",
+    "pythonPlatform": "Windows",
+    "executionEnvironments": [
+        {
+            "root": ".",
+            "extraPaths": [
+                ".venv/Lib/site-packages"
+            ]
+        }
+    ]
+}
